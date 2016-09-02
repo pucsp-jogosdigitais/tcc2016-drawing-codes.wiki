@@ -1,6 +1,6 @@
 ###Modos de jogo:
-Last one alive
-Damage king
-Domination
+`<p>`Last one alive`</p>`
+`<p>`Damage king`</p>`
+`<p>`Domination`</p>`
 
 ###Personagens skills:
