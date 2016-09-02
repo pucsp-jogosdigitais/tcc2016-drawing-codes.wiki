@@ -1,0 +1,1 @@
+Elementarium é um jogo de ação, multijogador local. O jogo é brasileiro e está sendo produzido como Trabalho de Conclusão de Curso de alunos de Jogos Digitais da PUC-SP .
