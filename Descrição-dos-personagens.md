@@ -1,11 +1,11 @@
-#Magnus
-###Fogin
+###Magnus
+Fogin
 
-#Mayah
-###Gelin
+###Mayah
+Gelin
 
-#Ein
-###Ventin
+###Ein
+Ventin
 
-#Melkor
-###Neguin
+###Melkor
+Neguin
