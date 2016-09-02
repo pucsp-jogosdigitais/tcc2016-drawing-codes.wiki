@@ -1,4 +1,4 @@
-Projeto de TCC. Integrantes:
+**Projeto de TCC. Integrantes:**
 
 Allan Eduardo
 
